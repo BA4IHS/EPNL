@@ -1,0 +1,9 @@
+#ifndef EPNL_VERSION_H
+#define EPNL_VERSION_H
+
+#define EPNL_VERSION_MAJOR 0
+#define EPNL_VERSION_MINOR 1
+#define EPNL_VERSION_PATCH 0
+#define EPNL_VERSION_STRING "0.1.0"
+
+#endif /* EPNL_VERSION_H */
